@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title-jr-small">
+  <title id="title-jr-small">Jake Reddy — Small-Size / Favicon Cut (16–24 px)</title>
+  <!-- Boldened code angle brackets < > for 16px legibility (exact 45-deg arms) -->
+  <path fill="#0052CC" d="M 68 64 L 4 128 L 68 192 L 86 174 L 40 128 L 86 82 Z"/>
+  <path fill="#0052CC" d="M 188 64 L 252 128 L 188 192 L 170 174 L 216 128 L 170 82 Z"/>
+  <!-- Simplified bold J center mark for 16px clarity -->
+  <path fill="#000000" d="M 126 76 H 154 V 180 H 96 V 136 H 122 V 154 H 126 Z"/>
+</svg>

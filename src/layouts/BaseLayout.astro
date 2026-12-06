@@ -23,6 +23,11 @@ const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteOrigin).to
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#000000" />
     <link rel="canonical" href={canonicalUrl} />
     {description && <meta name="description" content={description} />}
     <meta property="og:site_name" content="Jake Reddy" />

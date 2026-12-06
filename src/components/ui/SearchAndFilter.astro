@@ -47,7 +47,7 @@ const { placeholder, tags, totalCount, targetSelector } = Astro.props;
         class="filter-tag-pill font-display text-xs font-semibold px-3 py-1.5 border border-black dark:border-white bg-black dark:bg-white text-white dark:text-black transition-colors flex items-center gap-1.5 cursor-pointer"
       >
         <span
-          class="pill-dot w-1.5 h-1.5 bg-[#7c3aed] dark:bg-[#a78bfa] inline-block transition-colors"
+          class="pill-dot w-1.5 h-1.5 bg-[#0052CC] dark:bg-[#4D94FF] inline-block transition-colors"
         ></span>
         ALL
       </button>
@@ -168,7 +168,7 @@ const { placeholder, tags, totalCount, targetSelector } = Astro.props;
             );
             if (dot) {
               dot.classList.remove('bg-[#D4D4D4]', 'dark:bg-[#404040]');
-              dot.classList.add('bg-[#7c3aed]', 'dark:bg-[#a78bfa]');
+              dot.classList.add('bg-[#0052CC]', 'dark:bg-[#4D94FF]');
             }
           } else {
             pill.classList.remove(
@@ -188,7 +188,7 @@ const { placeholder, tags, totalCount, targetSelector } = Astro.props;
               'dark:border-[#333333]'
             );
             if (dot) {
-              dot.classList.remove('bg-[#7c3aed]', 'dark:bg-[#a78bfa]');
+              dot.classList.remove('bg-[#0052CC]', 'dark:bg-[#4D94FF]');
               dot.classList.add('bg-[#D4D4D4]', 'dark:bg-[#404040]');
             }
           }

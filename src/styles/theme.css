@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 @theme {
-  /* Nordic monochrome palette with electric purple accent */
+  /* Nordic monochrome palette with cobalt accent */
   --color-black: #000000;
   --color-white: #ffffff;
   --color-gray-100: #f5f5f5;
@@ -14,10 +14,10 @@
   --color-gray-800: #262626;
   --color-gray-900: #171717;
 
-  /* Purple Accent Tokens (used sparingly for high impact) */
-  --color-purple-accent: #7c3aed; /* Light mode electric purple */
-  --color-purple-accent-light: #a78bfa; /* Dark mode vibrant violet */
-  --color-purple-bg: rgba(124, 58, 237, 0.08);
+  /* Cobalt Accent Tokens (used sparingly for high impact) */
+  --color-accent: #0052cc; /* Light mode cobalt accent */
+  --color-accent-light: #4d94ff; /* Dark mode cobalt light */
+  --color-accent-bg: rgba(0, 82, 204, 0.08);
 
   /* Design system tokens */
   --color-secondary: #595959;

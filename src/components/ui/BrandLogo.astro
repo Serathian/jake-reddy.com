@@ -1,0 +1,94 @@
+---
+export type BrandLogoVariant = 'symbol' | 'symbol-small' | 'horizontal';
+
+interface Props {
+  variant?: BrandLogoVariant;
+  decorative?: boolean;
+  label?: string;
+  class?: string;
+}
+
+const {
+  variant = 'symbol',
+  decorative = false,
+  label = 'Jake Reddy',
+  class: className = '',
+} = Astro.props;
+
+const viewBox = variant === 'horizontal' ? '0 0 820 256' : '0 0 256 256';
+const isSmall = variant === 'symbol-small';
+const isHorizontal = variant === 'horizontal';
+const titleId = `jr-brand-logo-${variant}`;
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox={viewBox}
+  role={decorative ? undefined : 'img'}
+  aria-hidden={decorative ? 'true' : undefined}
+  aria-labelledby={decorative ? undefined : titleId}
+  class={`block shrink-0 ${className}`}
+>
+  {!decorative && <title id={titleId}>{label}</title>}
+
+  {
+    isSmall ? (
+      <g>
+        {/* Boldened code angle brackets < > for 16–24px legibility */}
+        <path
+          class="fill-[#0052CC] dark:fill-[#4D94FF] transition-colors duration-200"
+          d="M 68 64 L 4 128 L 68 192 L 86 174 L 40 128 L 86 82 Z"
+        />
+        <path
+          class="fill-[#0052CC] dark:fill-[#4D94FF] transition-colors duration-200"
+          d="M 188 64 L 252 128 L 188 192 L 170 174 L 216 128 L 170 82 Z"
+        />
+        {/* Simplified bold J center mark for small-size clarity */}
+        <path
+          class="fill-black dark:fill-white transition-colors duration-200"
+          d="M 126 76 H 154 V 180 H 96 V 136 H 122 V 154 H 126 Z"
+        />
+      </g>
+    ) : (
+      <>
+        <g>
+          {/* Code angle brackets < > in Cobalt Accent (#0052CC / #4D94FF on dark) */}
+          <path
+            class="fill-[#0052CC] dark:fill-[#4D94FF] transition-colors duration-200"
+            d="M 62 72 L 6 128 L 62 184 L 76 170 L 34 128 L 76 86 Z"
+          />
+          <path
+            class="fill-[#0052CC] dark:fill-[#4D94FF] transition-colors duration-200"
+            d="M 194 72 L 250 128 L 194 184 L 180 170 L 222 128 L 180 86 Z"
+          />
+          {/* Sharp geometric JR monogram in Black (#000000 / #ffffff on dark) */}
+          <path
+            class="fill-black dark:fill-white transition-colors duration-200"
+            d="M 104 86 H 120 V 170 H 82 V 140 H 98 V 154 H 104 Z"
+          />
+          <path
+            class="fill-black dark:fill-white transition-colors duration-200"
+            fill-rule="evenodd"
+            d="M 132 86 H 174 V 134 H 160 L 176 170 H 158 L 144 134 V 170 H 132 Z M 148 100 V 120 H 160 V 100 Z"
+          />
+        </g>
+
+        {isHorizontal && (
+          <g>
+            <text
+              x="284"
+              y="148"
+              font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+              font-size="60"
+              font-weight="600"
+              letter-spacing="-1"
+              class="fill-black dark:fill-white transition-colors duration-200"
+            >
+              JAKE REDDY
+            </text>
+          </g>
+        )}
+      </>
+    )
+  }
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 300" width="512" height="300" role="img" aria-labelledby="title-jr-stacked">
+  <title id="title-jr-stacked">Jake Reddy — Stacked Lockup (Colour)</title>
+  <g id="symbol" transform="translate(144, 0) scale(0.875)">
+    <path fill="#0052CC" d="M 62 72 L 6 128 L 62 184 L 76 170 L 34 128 L 76 86 Z"/>
+    <path fill="#0052CC" d="M 194 72 L 250 128 L 194 184 L 180 170 L 222 128 L 180 86 Z"/>
+    <path fill="#000000" d="M 104 86 H 120 V 170 H 82 V 140 H 98 V 154 H 104 Z"/>
+    <path fill="#000000" fill-rule="evenodd" d="
+      M 132 86 H 174 V 134 H 160 L 176 170 H 158 L 144 134 V 170 H 132 Z
+      M 148 100 V 120 H 160 V 100 Z
+    "/>
+  </g>
+  <g id="wordmark">
+    <text x="256" y="254" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="600" letter-spacing="-0.8" fill="#000000">JAKE REDDY</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" role="img" aria-labelledby="title-jr-horiz-dark">
+  <title id="title-jr-horiz-dark">Jake Reddy — Horizontal Lockup (On Dark)</title>
+  <g id="symbol">
+    <path fill="#4D94FF" d="M 62 72 L 6 128 L 62 184 L 76 170 L 34 128 L 76 86 Z"/>
+    <path fill="#4D94FF" d="M 194 72 L 250 128 L 194 184 L 180 170 L 222 128 L 180 86 Z"/>
+    <path fill="#ffffff" d="M 104 86 H 120 V 170 H 82 V 140 H 98 V 154 H 104 Z"/>
+    <path fill="#ffffff" fill-rule="evenodd" d="
+      M 132 86 H 174 V 134 H 160 L 176 170 H 158 L 144 134 V 170 H 132 Z
+      M 148 100 V 120 H 160 V 100 Z
+    "/>
+  </g>
+  <g id="wordmark">
+    <text x="284" y="148" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="60" font-weight="600" letter-spacing="-1" fill="#ffffff">JAKE REDDY</text>
+  </g>
+</svg>
